@@ -231,7 +231,8 @@ function processArgs(args, options) {
       relayState: {
         description: 'Default SAML RelayState for SAMLResponse',
         required: false,
-        alias: 'rs'
+        alias: 'rs',
+        default: 'https://sybvensandbox.iad1.qualtrics.com?ssoConfigId=SC_ebPb7i2AFP2hU4m',
       },
       disableRequestAcsUrl: {
         description: 'Disables ability for SP AuthnRequest to specify Assertion Consumer URL',
