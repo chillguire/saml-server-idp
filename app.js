@@ -822,21 +822,24 @@ function _runServer(argv) {
   return httpServer;
 }
 
-function runServer(options) {
-  const args = processArgs([], options);
-  return _runServer(args.argv);
-}
+// function runServer(options) {
+//   const args = processArgs([], options);
+//   return _runServer(args.argv);
+// }
 
-function main () {
-  const args = processArgs(process.argv.slice(2));
-  _runServer(args.argv);
-}
+// function main () {
+//   const args = processArgs(process.argv.slice(2));
+//   _runServer(args.argv);
+// }
 
-module.exports = {
-  runServer,
-  main,
-};
+const args = processArgs(process.argv.slice(2));
+_runServer(args.argv);
 
-if (require.main === module) {
-  main();
-}
+// module.exports = {
+//   runServer,
+//   main,
+// };
+
+// if (require.main === module) {
+//   main();
+// }
