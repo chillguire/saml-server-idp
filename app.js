@@ -209,7 +209,7 @@ function processArgs(args, options) {
         description: 'SP Assertion Consumer URL',
         required: true,
         alias: 'acs',
-        default: 'https://co1.qualtrics.com/login/v1/sso/saml2/default-sp'
+        default: 'https://sybvensandbox.iad1.qualtrics.com/login/v1/sso/saml2/default-sp'
       },
       sloUrl: {
         description: 'SP Single Logout URL',
@@ -220,7 +220,7 @@ function processArgs(args, options) {
         description: 'SP Audience URI',
         required: true,
         alias: 'aud',
-        default: 'https://sybvensandbox.qualtrics.com/login/v1/sso/saml2/metadata'
+        default: 'https://sybvensandbox.iad1.qualtrics.com'
       },
       serviceProviderId: {
         description: 'SP Issuer/Entity URI',
