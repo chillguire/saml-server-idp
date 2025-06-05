@@ -209,7 +209,7 @@ function processArgs(args, options) {
         description: 'SP Assertion Consumer URL',
         required: true,
         alias: 'acs',
-        default: 'https://banesco.yul1.qualtrics.com/login/v1/sso/saml2/default-sp'
+        default: 'https://sybvensandbox.iad1.qualtrics.com/login/v1/sso/saml2/default-sp'
       },
       sloUrl: {
         description: 'SP Single Logout URL',
@@ -220,7 +220,7 @@ function processArgs(args, options) {
         description: 'SP Audience URI',
         required: true,
         alias: 'aud',
-        default: 'https://banesco.yul1.qualtrics.com'
+        default: 'https://sybvensandbox.iad1.qualtrics.com'
       },
       serviceProviderId: {
         description: 'SP Issuer/Entity URI',
@@ -232,7 +232,7 @@ function processArgs(args, options) {
         description: 'Default SAML RelayState for SAMLResponse',
         required: false,
         alias: 'rs',
-        default: 'https://banesco.ca1.qualtrics.com?ssoConfigId=SC_9QYhvtyNfQsfSHY',
+        default: 'https://sybvensandbox.iad1.qualtrics.com?ssoConfigId=SC_9QYhvtyNfQsfSHY',
       },
       disableRequestAcsUrl: {
         description: 'Disables ability for SP AuthnRequest to specify Assertion Consumer URL',
