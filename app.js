@@ -232,7 +232,7 @@ function processArgs(args, options) {
         description: 'Default SAML RelayState for SAMLResponse',
         required: false,
         alias: 'rs',
-        default: 'https://banesco.ca1.qualtrics.com?ssoConfigId=SC_0BBPJ9d6gMNgYca',
+        default: 'https://banesco.ca1.qualtrics.com?ssoConfigId=SC_0BBPJ9d6gMNgYcu',
       },
       disableRequestAcsUrl: {
         description: 'Disables ability for SP AuthnRequest to specify Assertion Consumer URL',
