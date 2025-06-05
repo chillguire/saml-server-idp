@@ -17,13 +17,13 @@ var profile = {
  * SAML Attribute Metadata
  */
 var metadata = [{
-  id: "firstName",
+  id: "nombre",
   optional: false,
   displayName: 'First Name',
   description: 'The given name of the user',
   multiValue: false
 }, {
-  id: "lastName",
+  id: "apellido",
   optional: false,
   displayName: 'Last Name',
   description: 'The surname of the user',
