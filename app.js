@@ -209,7 +209,7 @@ function processArgs(args, options) {
         description: 'SP Assertion Consumer URL',
         required: true,
         alias: 'acs',
-        default: 'https://bncx.iad1.qualtrics.com/login/v1/sso/saml2/default-sp'
+        default: 'https://sybvensandbox.iad1.qualtrics.com/login/v1/sso/saml2/default-sp'
       },
       sloUrl: {
         description: 'SP Single Logout URL',
@@ -220,7 +220,7 @@ function processArgs(args, options) {
         description: 'SP Audience URI',
         required: true,
         alias: 'aud',
-        default: 'https://bncx.iad1.qualtrics.com'
+        default: 'https://sybvensandbox.iad1.qualtrics.com'
       },
       serviceProviderId: {
         description: 'SP Issuer/Entity URI',
@@ -232,7 +232,7 @@ function processArgs(args, options) {
         description: 'Default SAML RelayState for SAMLResponse',
         required: false,
         alias: 'rs',
-        default: 'https://bncx.iad1.qualtrics.com?ssoConfigId=SC_2aVpRNCYCeMNrVk',
+        default: 'https://sybvensandbox.iad1.qualtrics.com?ssoConfigId=SC_ebPb7i2AFP2hU4m',
       },
       disableRequestAcsUrl: {
         description: 'Disables ability for SP AuthnRequest to specify Assertion Consumer URL',
